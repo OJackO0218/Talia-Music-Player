@@ -132,5 +132,12 @@ Switch modes at any time with **`[F10]`** or via the interface:
 
 ## Credits & Attribution
 
-* **Original Character Artwork**: Created by **[Dreamoon-Q](https://x.com/dreamoon131)** ([@dreamoon131](https://x.com/dreamoon131) on X / Twitter). Used under the artist's explicit permission.
+* **Original Character Artwork**: Created by **[Dreamoon-Q](https://x.com/dreamoon131)** ([@dreamoon131](https://x.com/dreamoon131) on X / Twitter). Used under the artist's explicit permission (not covered by the open-source code license).
 * **Character Rigging, Slicing & Visual Modifications**: Live2D layered eye-tracking rig, expression morphs (blinking, drowsy, asleep states), sprite slicing, and animation assets modified by **JackO**.
+
+---
+
+## License & Third-Party Notices
+
+* **Source Code**: Licensed under the **GNU General Public License v3.0 (`GPL-3.0-only`)** in compliance with PyQt6, mutagen, and FFmpeg — see [LICENSE](LICENSE).
+* **Third-Party Libraries, Bundled Fonts (`SIL OFL-1.1`), & Asset Terms**: See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [assets/fonts/OFL.txt](assets/fonts/OFL.txt).

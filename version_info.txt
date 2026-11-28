@@ -21,7 +21,7 @@ VSVersionInfo(
             StringStruct('FileDescription', 'Talia Desktop Music Player and Reactive Visualizer'),
             StringStruct('FileVersion', '2.6.0.0'),
             StringStruct('InternalName', 'Talia'),
-            StringStruct('LegalCopyright', 'Copyright 2026 Dreamoon-Q / JackO. All rights reserved.'),
+            StringStruct('LegalCopyright', 'GPL-3.0-only (JackO); Character Art: Dreamoon-Q (used with permission)'),
             StringStruct('OriginalFilename', 'Talia.exe'),
             StringStruct('ProductName', 'Talia Music Player'),
             StringStruct('ProductVersion', '2.6.0.0'),

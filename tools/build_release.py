@@ -85,11 +85,25 @@ def _ignore_assets(directory: str, names: list[str]) -> set[str]:
         if n in ("radio_cache", "lyrics_cache", "legacy", "__pycache__")
         or n.endswith((".pyc", ".log"))
         or (n.startswith("figma_") and n.endswith(".svg"))
-        or n in ("export.png", "bg_texture.png", "controller_panel_bg@2x.png", "chassis_body.jpg")
+        or n in (
+            "export.png",
+            "bg_texture.png",
+            "controller_panel_bg@2x.png",
+            "chassis_body.jpg",
+            "Cyberpunk.ttf",
+        )
     }
     if os.path.basename(directory) == "cyberpunk_ui":
         ignored.update(n for n in names if n not in _USED_CYBER_SFX)
     return ignored
+
+
+def copy_legal_files() -> None:
+    """Include GPL-3.0 LICENSE and THIRD_PARTY_NOTICES alongside distributed binaries."""
+    for fname in ("LICENSE", "THIRD_PARTY_NOTICES.md"):
+        src = os.path.join(PROJECT_ROOT, fname)
+        if os.path.exists(src):
+            shutil.copy2(src, os.path.join(APP_STAGE, fname))
 
 
 def copy_assets() -> None:
@@ -229,6 +243,13 @@ CONTROLS:
 - [F10]: Switch Audio Mode (Local Player vs Desktop Audio).
 - [F11]: Toggle Eco Mode (reduced CPU/FPS).
 
+LICENSE & CREDITS:
+- Source code is licensed under GNU GPL v3.0 (GPL-3.0-only). See LICENSE.
+- Bundled fonts (Rajdhani, Share Tech Mono) are licensed under SIL OFL-1.1.
+- Original Talia artwork by Dreamoon-Q (@dreamoon131), used with permission.
+- See THIRD_PARTY_NOTICES.md and https://github.com/OJackO0218/Talia-Music-Player
+  for full dependency notices and corresponding source code.
+
 Enjoy!
 """
     with open(os.path.join(APP_STAGE, "README.txt"), "w", encoding="utf-8") as handle:
@@ -276,6 +297,7 @@ def main(argv=None) -> None:
     bundle_ffmpeg()
     write_release_settings()
     write_readme()
+    copy_legal_files()
     zip_release()
 
     try:

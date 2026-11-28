@@ -2,7 +2,14 @@
 name = "talia"
 version = "2.6.0"
 description = "Transparent desktop music player, character overlay, and audio visualizer."
+readme = "README.md"
+license = "GPL-3.0-only"
+authors = [{ name = "JackO" }]
 requires-python = ">=3.11"
+
+[project.urls]
+Homepage = "https://github.com/OJackO0218/Talia-Music-Player"
+Repository = "https://github.com/OJackO0218/Talia-Music-Player"
 
 [tool.black]
 line-length = 100
